@@ -3,3 +3,10 @@
 - 1 Bone Block
 
 ![image](https://github.com/user-attachments/assets/cabbb236-1146-4a7d-81ff-9c1ef16a9943)
+
+
+# Shinx Ears
+- 1 Gold Nugget
+- 4 Cyan Wool
+
+![image](https://github.com/user-attachments/assets/e651583c-a8cb-4a79-b437-409fde97ebf6)
