@@ -31,3 +31,11 @@
 - 4 Blaze Rods
 
 ![image](https://github.com/user-attachments/assets/c70b070b-6e16-4cfc-a4da-99a48e643289)
+
+
+# Meloetta
+- 3 Black Wool
+- 1 Stick
+
+![image](https://github.com/user-attachments/assets/7c943e68-0549-455b-aa84-8459bb1e7d54)
+
