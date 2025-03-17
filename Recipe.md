@@ -26,3 +26,8 @@
 ![image](https://github.com/user-attachments/assets/2c5d6ed1-e28c-4c2d-aea2-e0c57bf42d6d)
 
 
+# Charizard Wings
+- 1 Cyan Wool
+- 4 Blaze Rods
+
+![image](https://github.com/user-attachments/assets/c70b070b-6e16-4cfc-a4da-99a48e643289)
