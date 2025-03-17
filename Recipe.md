@@ -18,3 +18,11 @@
 
 ![image](https://github.com/user-attachments/assets/e861ff98-5887-4ae7-931b-853cc7f2324d)
 
+
+# Bulbasaur Bulb
+- 4 Lilypads
+- 1 Any Leaves Block
+
+![image](https://github.com/user-attachments/assets/2c5d6ed1-e28c-4c2d-aea2-e0c57bf42d6d)
+
+
