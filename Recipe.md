@@ -39,3 +39,8 @@
 
 ![image](https://github.com/user-attachments/assets/7c943e68-0549-455b-aa84-8459bb1e7d54)
 
+
+# Chikortia
+- 3 Lilypads
+
+![image](https://github.com/user-attachments/assets/82b89a75-a1b5-467c-8f1b-71f767960e48)
